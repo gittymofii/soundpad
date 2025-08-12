@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>sound</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+    <script
+      src="https://kit.fontawesome.com/8eac375992.js"
+      crossorigin="anonymous"></script>
+  </head>
+  <body>
+    <i class="fa-solid fa-pause" id="pause"></i>
+    <i class="fa-solid fa-plus" id="add"></i>
+    <i class="fa-solid fa-palette" id="icon"></i>
+    <div class="color-switcher" id="sigma">
+      <label for="color">Color Switcher</label>
+      <input type="color" id="color" />
+    </div>
+    <h1 id="header">SoundPad</h1>
+    <div class="container" id="container">
+      <!-- <button id="button">BUY</button> -->
+    </div>
+    <audio src="buy.mp3" id="sound"></audio>
+    <div class="btn-create" id="btn-create">
+      <div class="group">
+        <label>name</label><input type="text" id="inputName" />
+      </div>
+      <i class="fa-solid fa-arrow-right" id="arrow"></i>
+    </div>
+    <div class="btn-create1" id="btn-create1">
+      <div class="group1">
+        <div class="border">
+          <div class="input">
+            <div class="circle">
+              <input type="file" id="input-file" /><i
+                class="fa-solid fa-arrow-up-from-bracket"></i>
+            </div>
+          </div>
+          <span>upload sound</span>
+        </div>
+        <div class="file-name">
+          <label id="label"></label><i class="fa-solid fa-trash"></i>
+        </div>
+        <button id="save">Save</button>
+      </div>
+    </div>
+  </body>
+</html>
